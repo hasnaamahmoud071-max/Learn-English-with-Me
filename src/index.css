@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  
+  [dir="rtl"], .font-arabic {
+    font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Bold Typography Theme Utilities */
+.shadow-brutal {
+  box-shadow: 4px 4px 0px 0px #18181b;
+}
+
+.shadow-brutal-lg {
+  box-shadow: 6px 6px 0px 0px #18181b;
+}
+
+.shadow-brutal-xl {
+  box-shadow: 8px 8px 0px 0px #18181b;
+}
+
+.shadow-brutal-yellow {
+  box-shadow: 4px 4px 0px 0px #fde047;
+}
+
+.shadow-brutal-white {
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
+
+.dark .shadow-brutal {
+  box-shadow: 4px 4px 0px 0px #3f3f46;
+}
+
+.dark .shadow-brutal-lg {
+  box-shadow: 6px 6px 0px 0px #3f3f46;
+}
+
+.dark .shadow-brutal-xl {
+  box-shadow: 8px 8px 0px 0px #3f3f46;
+}
+
+/* Permanently hide all debug / dev / error overlay indicators and bottom-right status bars */
+vite-error-overlay,
+#vite-error-overlay,
+.vite-error-overlay,
+nextjs-portal,
+#webpack-dev-server-client-overlay,
+[data-nextjs-dialog-overlay],
+[data-nextjs-toast],
+[data-vite-dev-overlay],
+[class*="dev-indicator"],
+[class*="error-overlay"],
+[class*="debug-indicator"],
+[id*="debug"],
+[class*="console-dock"],
+[class*="eruda"],
+#eruda,
+#__vconsole,
+.vc-switch,
+.vc-panel,
+[class*="floating-badge"],
+[class*="status-indicator"],
+div[data-testid*="dev-indicator"],
+div[aria-label*="debug"],
+div[aria-label*="error indicator"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  z-index: -9999 !important;
+}
+

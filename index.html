@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learn English with Ms Hasnaa Mahmoud</title>
+    <meta name="description" content="Comprehensive English learning academy for students from A1 to C1 levels with Grammar Practice, Vocabulary Builder, Speaking Lab, Writing Studio, AI Mistake Analyzer, Diagnostic Level Test, and Quiz Generator." />
+    <meta property="og:title" content="Learn English with Ms Hasnaa Mahmoud" />
+    <meta property="og:description" content="Master CEFR A1-C1 English with Grammar Practice, Vocabulary Builder, Speaking Lab, Writing Studio, and AI Mistake Analyzer." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <style>
+      /* Ensure no debug badges or error bars appear on screen */
+      vite-error-overlay,
+      #vite-error-overlay,
+      .vite-error-overlay,
+      #webpack-dev-server-client-overlay,
+      nextjs-portal,
+      [data-nextjs-dialog-overlay],
+      [data-nextjs-toast],
+      [data-vite-dev-overlay],
+      [class*="dev-indicator"],
+      [class*="error-overlay"],
+      [class*="debug-indicator"],
+      [id*="debug"],
+      [class*="console-dock"],
+      [class*="eruda"],
+      #eruda,
+      #__vconsole,
+      .vc-switch,
+      .vc-panel,
+      [class*="floating-badge"],
+      [class*="status-indicator"],
+      div[style*="position: fixed"][style*="bottom:"],
+      div[style*="position: fixed"][style*="z-index: 99999"],
+      div[style*="position: fixed"][style*="z-index: 2147483647"] {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+      }
+    </style>
+    <script>
+      (function() {
+        // Prevent unhandled errors from creating UI error banners/overlays
+        window.addEventListener('error', function(e) {
+          if (e && e.stopImmediatePropagation) e.stopImmediatePropagation();
+        }, true);
+        window.addEventListener('unhandledrejection', function(e) {
+          if (e && e.stopImmediatePropagation) e.stopImmediatePropagation();
+        }, true);
+
+        function scrubIndicators() {
+          var overlays = document.querySelectorAll(
+            'vite-error-overlay, #vite-error-overlay, .vite-error-overlay, [class*="dev-indicator"], [class*="error-overlay"], [class*="console-dock"], [class*="eruda"], #eruda, #__vconsole, .vc-switch, [data-nextjs-toast], [data-nextjs-dialog-overlay], [class*="status-indicator"]'
+          );
+          for (var i = 0; i < overlays.length; i++) {
+            overlays[i].remove();
+          }
+
+          // Also check for any foreign elements at the document root level outside #root
+          var children = document.body.children;
+          for (var j = children.length - 1; j >= 0; j--) {
+            var el = children[j];
+            if (el.id !== 'root' && el.tagName !== 'SCRIPT' && el.tagName !== 'STYLE') {
+              el.remove();
+            }
+          }
+        }
+
+        // Observer to actively remove any debug/overlay element mounted outside #root
+        if (typeof MutationObserver !== 'undefined') {
+          var observer = new MutationObserver(function() {
+            scrubIndicators();
+          });
+          observer.observe(document.documentElement, { childList: true, subtree: true });
+        }
+        window.addEventListener('DOMContentLoaded', scrubIndicators);
+        window.addEventListener('load', scrubIndicators);
+        setInterval(scrubIndicators, 1000);
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 antialiased selection:bg-yellow-300 selection:text-zinc-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

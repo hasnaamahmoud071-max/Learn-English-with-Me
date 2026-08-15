@@ -1,0 +1,6 @@
+{
+  "name": "Learn English with Ms Hasnaa Mahmoud",
+  "description": "Comprehensive English learning academy for students from A1 to C1 levels with Grammar Practice, Vocabulary Builder, Speaking Lab, Writing Studio, AI Mistake Analyzer, Diagnostic Level Test, and Quiz Generator.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
